@@ -1,0 +1,33 @@
+{
+  "name": "fasum-cloud",
+  "version": "1.0.0",
+  "description": "\"REST API fasum menggunakan Express.js\"",
+  "keywords": [
+    "\"nodejs\"",
+    "\"express\"",
+    "\"firebase\""
+  ],
+  "homepage": "https://github.com/Damann06/fasum-cloud#readme",
+  "bugs": {
+    "url": "https://github.com/Damann06/fasum-cloud/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Damann06/fasum-cloud.git"
+  },
+  "license": "ISC",
+  "author": "DimasAndrian",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "\"echo \\\"Error: no test specified\\\" && exit 1\""
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "firebase-admin": "^13.10.0",
+    "nodemon": "^3.1.14"
+  }
+}
